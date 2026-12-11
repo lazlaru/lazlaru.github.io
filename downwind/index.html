@@ -25,6 +25,10 @@
   dd { margin: 4px 0 0; color: #c9cfdd; }
   footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--line); color: var(--muted); font-size: 15px;
     display: flex; gap: 8px 24px; flex-wrap: wrap; justify-content: space-between; }
+  .store { display: inline-flex; align-items: center; gap: 10px; margin: 20px 0 0; padding: 11px 22px; border-radius: 12px; background: #fff; color: #000; text-decoration: none; font-weight: 600; font-size: 17px; line-height: 1.2; text-align: left; }
+  .store small { display: block; font-weight: 400; font-size: 12px; }
+  .store svg { width: 26px; height: 26px; flex: none; }
+  .store:hover, .store:focus-visible { background: var(--accent); }
   .home { display: block; width: fit-content; margin: 0 0 28px; font-size: 15px; color: var(--muted); text-decoration: none; }
   .home:hover, .home:focus-visible { color: var(--accent); text-decoration: underline; }
 </style>
@@ -39,6 +43,10 @@
       <p>Free for iPhone, iPad and Mac · by LD Clinton</p>
     </div>
   </header>
+  <a class="store" href="https://apps.apple.com/app/downwind-airport-traffic/id6835195461">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.37 12.6c-.02-2.3 1.88-3.4 1.96-3.46-1.07-1.56-2.73-1.77-3.32-1.8-1.41-.14-2.76.83-3.47.83-.72 0-1.82-.81-2.99-.79-1.54.02-2.96.9-3.75 2.27-1.6 2.78-.41 6.89 1.15 9.14.76 1.1 1.67 2.34 2.86 2.3 1.15-.05 1.58-.74 2.97-.74 1.38 0 1.77.74 2.98.72 1.23-.02 2.01-1.12 2.76-2.23.87-1.28 1.23-2.52 1.25-2.58-.03-.01-2.39-.92-2.4-3.66zM14.1 5.86c.63-.77 1.06-1.83.94-2.89-.91.04-2.02.61-2.67 1.37-.58.67-1.1 1.76-.96 2.8 1.02.08 2.06-.52 2.69-1.28z"/></svg>
+    <span><small>Free on the</small>App Store</span>
+  </a>
 
   <p>Downwind is for pilots and plane spotters. It shows the live traffic around an airport and the runway in use, decodes the weather, replays the last hour, and debriefs your own flights: takeoffs, landings, pattern altitude and approach stability.</p>
 
